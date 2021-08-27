@@ -23,3 +23,13 @@
       - [x] 支持无附件富文本邮件
 
 在使用钉钉、企业微信以及飞书机器人的过程中需要注意，当前sdk并未提供限流或者文本聚合能力，所以需要使用者在使用过程中自行实现对应的逻辑。
+
+## 使用
+在项目当中引入如下maven依赖：
+```xml
+<dependency>
+  <groupId>com.brucebat</groupId>
+  <artifactId>spring-boot-starter-message</artifactId>
+  <version>${latest.version}</version>
+</dependency>
+```
