@@ -1,7 +1,7 @@
 # Easy Message
 
 ## 简介
-本工具以SpringBoot-starter的形式提供了较为常见的几种消息推送服务的能力，主要集中在以下服务：
+本工具以spring-boot-starter的形式提供了较为常见的几种消息推送服务的能力，主要集中在以下服务：
 - [x] 钉钉机器人
     - [x] 支持文本、markdown、link、actionCard等全部格式的消息发送
     - [x] 支持配置文件或动态传入钉钉机器人accessToken和签名
